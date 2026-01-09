@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Parakacuk | Home Service Laptop & PC</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f6f8;
+        color: #333;
+      }
+      header {
+        background: #1e88e5;
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+      }
+      section {
+        padding: 30px 20px;
+        max-width: 900px;
+        margin: auto;
+      }
+      h2 {
+        color: #1e88e5;
+      }
+      .services li {
+        margin: 8px 0;
+      }
+      .cta {
+        background: #ffb300;
+        padding: 15px;
+        text-align: center;
+        margin: 30px 0;
+        font-weight: bold;
+      }
+      form {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+      }
+      input,
+      textarea,
+      select,
+      button {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+      }
+      button {
+        background: #1e88e5;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #eee;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>PARAKACUK</h1>
+      <p><strong>Laptop & PC Beres, Tanpa Ribet.</strong></p>
+      <p>Kami Datang, Perangkat Jadi Optimal</p>
+    </header>
+
+    <section>
+      <h2>Tentang Kami</h2>
+      <p>
+        Parakacuk adalah layanan
+        <strong>home service Laptop & PC</strong> yang melayani
+        perbaikan langsung ke rumah Anda.
+      </p>
+
+      <h2>Layanan Kami</h2>
+      <ul class="services">
+        <li>Instal Ulang Windows</li>
+        <li>Maintenance & Cleaning</li>
+        <li>Upgrade Laptop & PC</li>
+        <li>Konsultasi Laptop & PC</li>
+      </ul>
+
+      <div class="cta">
+        Servis Langsung ke Rumah • Aman & Terpercaya
+      </div>
+
+      <h2>Form Booking Service</h2>
+      <!-- FORM MVP -->
+      <form
+        action="https://formsubmit.co/EMAILKAMU@gmail.com"
+        method="POST"
+      >
+        <input
+          type="text"
+          name="nama"
+          placeholder="Nama Lengkap"
+          required
+        />
+        <input
+          type="tel"
+          name="whatsapp"
+          placeholder="Nomor WhatsApp"
+          required
+        />
+
+        <select name="perangkat" required>
+          <option value="">Pilih Perangkat</option>
+          <option>Laptop</option>
+          <option>PC</option>
+        </select>
+
+        <textarea
+          name="keluhan"
+          placeholder="Keluhan Perangkat"
+          required
+        ></textarea>
+        <textarea
+          name="alamat"
+          placeholder="Alamat Lengkap"
+          required
+        ></textarea>
+
+        <input type="date" name="jadwal" required />
+
+        <button type="submit">Pesan Sekarang</button>
+      </form>
+    </section>
+
+    <footer class="text-center p-5">
+      <p>© 2026 Parakacuk Home Service</p>
+      <div>
+        <a href="https://wa.me/6285647915756">
+          <i class="bi bi-whatsapp h2 p-2 text-dark"></i>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Tombol Back to Top -->
+    <button
+      id="backToTop"
+      class="btn btn-danger rounded-circle position-fixed d-none"
+      style="
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        z-index: 1000;
+        padding: 0;
+      "
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script type="text/javascript">
+      const backToTop = document.getElementById("backToTop");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 200) {
+          backToTop.classList.remove("d-none");
+          backToTop.classList.add("d-block");
+        } else {
+          backToTop.classList.add("d-none");
+          backToTop.classList.remove("d-block");
+        }
+      });
+
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>
